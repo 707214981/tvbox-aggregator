@@ -2879,6 +2879,46 @@
     {
       "name": "[剔除720] 【GitHub-tgjqr/gfwlist/9c0a9911a4bc2b2af8d9ccda2b392d22a0782259/gfw.json】",
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/tgjqr/gfwlist/9c0a9911a4bc2b2af8d9ccda2b392d22a0782259/gfw.json"
+    },
+    {
+      "name": "[剔除721] 【GitHub-hebijunge/tvbox-config/15ea70437dff05b09befda403523676489475ae6/raw/vod/TVbox%E5%AE%8C%E6%95%B4%E7%89%88~50a75d.json】",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/15ea70437dff05b09befda403523676489475ae6/raw/vod/TVbox%E5%AE%8C%E6%95%B4%E7%89%88~50a75d.json"
+    },
+    {
+      "name": "[剔除722] 【GitHub-fenghao0/tvbox/0066b7f16bfd5981ce3099069693b33a37994845/config/CJK/status.json】",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/fenghao0/tvbox/0066b7f16bfd5981ce3099069693b33a37994845/config/CJK/status.json"
+    },
+    {
+      "name": "[剔除723] 【GitHub-hebijunge/tvbox-config/15ea70437dff05b09befda403523676489475ae6/raw/vod/history/2026-12-24/%E6%91%B8%E9%B1%BC~2562c4.json】",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/15ea70437dff05b09befda403523676489475ae6/raw/vod/history/2026-12-24/%E6%91%B8%E9%B1%BC~2562c4.json"
+    },
+    {
+      "name": "[剔除724] 【GitHub-hebijunge/tvbox-config/15ea70437dff05b09befda403523676489475ae6/raw/vod/history/2026-12-09/%E7%8E%8B%E4%BA%8C%E5%B0%8F~579720.json】",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/15ea70437dff05b09befda403523676489475ae6/raw/vod/history/2026-12-09/%E7%8E%8B%E4%BA%8C%E5%B0%8F~579720.json"
+    },
+    {
+      "name": "[剔除725] 【GitHub-kochetkov-ma/brewdoc/b1c2de5a16989536c1f61a25624eb872759b67fd/benchmarks/results/0.16.0/sealed-script-pages/left-out.json】",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/kochetkov-ma/brewdoc/b1c2de5a16989536c1f61a25624eb872759b67fd/benchmarks/results/0.16.0/sealed-script-pages/left-out.json"
+    },
+    {
+      "name": "[剔除726] 【GitHub-JiaheGit/home-routing-lists/3fc7b8d6c3b036a6092dc26e11f621b46910bea3/rule-set/gfw_banlist.json】",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/JiaheGit/home-routing-lists/3fc7b8d6c3b036a6092dc26e11f621b46910bea3/rule-set/gfw_banlist.json"
+    },
+    {
+      "name": "[剔除727] 【GitHub-aitvbee/tvbee-store/975dfc0bb32a9ee2c85068a2606b2359f61b1a3d/catalog/catalog.json】",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/aitvbee/tvbee-store/975dfc0bb32a9ee2c85068a2606b2359f61b1a3d/catalog/catalog.json"
+    },
+    {
+      "name": "[剔除728] 【GitHub-hebijunge/tvbox-config/15ea70437dff05b09befda403523676489475ae6/state/upstream_latency.json】",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/15ea70437dff05b09befda403523676489475ae6/state/upstream_latency.json"
+    },
+    {
+      "name": "[剔除729] 【GitHub-hebijunge/tvbox-config/15ea70437dff05b09befda403523676489475ae6/raw/vod/%E7%8E%8B%E4%BA%8C%E5%B0%8F~a4479f.json】",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/15ea70437dff05b09befda403523676489475ae6/raw/vod/%E7%8E%8B%E4%BA%8C%E5%B0%8F~a4479f.json"
+    },
+    {
+      "name": "[剔除730] 【GitHub-hebijunge/tvbox-config/15ea70437dff05b09befda403523676489475ae6/raw/vod/X4%E8%8F%A0%E8%8F%9C%E5%9B%AD~718ce9.json】",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/15ea70437dff05b09befda403523676489475ae6/raw/vod/X4%E8%8F%A0%E8%8F%9C%E5%9B%AD~718ce9.json"
     }
   ]
 }
